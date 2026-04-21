@@ -1,0 +1,45 @@
+<div class="notifications-container">
+  <div class="notifications-header">
+    <div>
+      <h1 class="page-title">Notifications</h1>
+      <p class="page-subtitle">{{ activeNotifications.length }} unread notification{{ activeNotifications.length !== 1 ? 's' : '' }}</p>
+    </div>
+    <button mat-stroked-button color="primary" (click)="dismissAll()" *ngIf="activeNotifications.length > 0">
+      <mat-icon>done_all</mat-icon>
+      Dismiss All
+    </button>
+  </div>
+
+  <div class="notifications-list" *ngIf="activeNotifications.length > 0; else empty">
+    <div
+      *ngFor="let notification of activeNotifications"
+      class="alert-banner"
+      [class]="'alert-' + notification.type"
+      role="alert"
+    >
+      <div class="alert-icon-wrap">
+        <mat-icon class="alert-icon">
+          <ng-container *ngIf="notification.type === 'fraud'">warning</ng-container>
+          <ng-container *ngIf="notification.type === 'confirmation'">check_circle</ng-container>
+          <ng-container *ngIf="notification.type === 'info'">info</ng-container>
+        </mat-icon>
+      </div>
+
+      <div class="alert-content">
+        <span class="alert-title">{{ notification.title }}</span>
+        <span class="alert-message">{{ notification.message }}</span>
+      </div>
+
+      <button mat-icon-button class="dismiss-btn" (click)="dismiss(notification.id)" aria-label="Dismiss notification">
+        <mat-icon>close</mat-icon>
+      </button>
+    </div>
+  </div>
+
+  <ng-template #empty>
+    <div class="empty-state">
+      <mat-icon class="empty-icon">notifications_none</mat-icon>
+      <p>You're all caught up! No new notifications.</p>
+    </div>
+  </ng-template>
+</div>

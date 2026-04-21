@@ -1,0 +1,94 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+  padding: 24px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 16px 8px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1) !important;
+
+  mat-card-header {
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 8px;
+
+    .mat-card-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+
+    .mat-card-subtitle {
+      margin-top: 4px;
+      font-size: 0.95rem;
+      color: #666;
+    }
+  }
+}
+
+.bank-name {
+  color: #c0392b;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.bank-logo {
+  height: 48px;
+  width: auto;
+  display: block;
+  margin: 0 auto 4px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.sign-in-btn {
+  margin-top: 8px;
+  height: 48px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.sso-btn {
+  height: 48px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.divider-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0 16px;
+
+  .divider {
+    flex: 1;
+    border: none;
+    border-top: 1px solid #e0e0e0;
+  }
+
+  .divider-label {
+    color: #999;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+}
+
+.login-footer {
+  justify-content: center;
+  padding-top: 0;
+}

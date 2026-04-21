@@ -1,0 +1,25 @@
+<mat-card class="account-card">
+  <mat-card-header>
+    <mat-card-title>
+      <mat-icon class="account-icon">account_balance</mat-icon>
+      Checking Account
+    </mat-card-title>
+    <mat-card-subtitle>Acct ending in {{ accountNumber | slice:-4 }}</mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content>
+    <div class="balance-section">
+      <span class="balance-label">Available Balance</span>
+      <span class="balance-amount">{{ balance | currency:'USD':'symbol':'1.2-2' }}</span>
+    </div>
+    <div class="account-meta">
+      <span class="account-number">Account: •••• •••• {{ accountNumber | slice:-4 }}</span>
+      <span class="account-type">Personal Checking</span>
+    </div>
+  </mat-card-content>
+
+  <mat-card-actions>
+    <button mat-button color="primary">Transfer Funds</button>
+    <button mat-button color="primary">Pay Bills</button>
+  </mat-card-actions>
+</mat-card>
