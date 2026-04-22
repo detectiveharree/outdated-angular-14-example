@@ -12,13 +12,12 @@
   max-width: 420px;
   padding: 16px 8px;
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1) !important;
-
   mat-card-header {
     flex-direction: column;
     align-items: center;
     margin-bottom: 8px;
 
-    .mat-card-title {
+    .mat-mdc-card-title {
       display: flex;
       align-items: center;
       gap: 10px;
@@ -27,7 +26,7 @@
       color: #1a1a2e;
     }
 
-    .mat-card-subtitle {
+    .mat-mdc-card-subtitle {
       margin-top: 4px;
       font-size: 0.95rem;
       color: #666;
