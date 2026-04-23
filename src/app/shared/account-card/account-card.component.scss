@@ -5,7 +5,7 @@
   padding: 8px;
   box-shadow: 0 8px 32px rgba(26, 35, 126, 0.35) !important;
 
-  .mat-card-title {
+  .mat-mdc-card-title {
     color: rgba(255, 255, 255, 0.9);
     font-size: 1rem;
     font-weight: 500;
@@ -14,7 +14,7 @@
     gap: 8px;
   }
 
-  .mat-card-subtitle {
+  .mat-mdc-card-subtitle {
     color: rgba(255, 255, 255, 0.6);
   }
 
@@ -70,7 +70,7 @@
   border-radius: 12px;
 }
 
-.mat-card-actions {
+.mat-mdc-card-actions {
   padding: 0 !important;
 
   button {
